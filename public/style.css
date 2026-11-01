@@ -1,0 +1,271 @@
+.contener {
+  max-width: 1250px;
+  margin: 0 auto;
+}
+.header {
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
+.header__box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header__titile {
+  color: #8b4513;
+  font-family: "Kanit", sans-serif;
+  font-size: 50px;
+  padding-bottom: 30px;
+}
+.header__text {
+  color: #a0522d;
+  font-family: "Kanit", sans-serif;
+  padding: 0;
+}
+.header__btn {
+  background-color: #8b4513;
+  color: white;
+  font-family: "Kanit", sans-serif;
+  border-radius: 5px;
+  border-color: white;
+  box-shadow: none;
+  height: 40px;
+  width: 180px;
+}
+.header__status {
+  color: white;
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  font-family: "Kanit", sans-serif;
+}
+.header__income {
+  background-color: #deb887;
+  height: 120px;
+  width: 180px;
+  color: #8b4513;
+  text-align: center;
+  line-height: 120px;
+}
+.header__expense {
+  background-color: #f5deb3;
+  height: 120px;
+  width: 180px;
+  color: #8b4513;
+  text-align: center;
+  line-height: 120px;
+}
+.header__balance {
+  background-color: #ffe4c4;
+  height: 120px;
+  width: 180px;
+  color: #8b4513;
+  text-align: center;
+  line-height: 120px;
+  font-family: "Kanit", sans-serif;
+}
+.header__date {
+  background-color: #ffe4c4;
+  height: 120px;
+  width: 180px;
+  color: #8b4513;
+  text-align: center;
+  line-height: 120px;
+  font-family: "Kanit", sans-serif;
+}
+.main__title {
+  color: #8b4513;
+  font-family: "Kanit", sans-serif;
+  padding-top: 80px;
+  font-size: 40px;
+  padding-bottom: 20px;
+}
+.main__table {
+  color: #8b4513;
+  font-family: "Kanit", sans-serif;
+  background-color: #f5deb3;
+  font-size: 20px;
+}
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 30px 10px;
+}
+th,
+td {
+  padding: 15px, 35px;
+  text-align: left;
+}
+.delete__btn {
+  background-color: #8b4513;
+  color: white;
+  font-family: "Kanit", sans-serif;
+  border-radius: 5px;
+  border-color: white;
+  box-shadow: none;
+  height: 20px;
+  width: 20px;
+}
+.table_exemple {
+}
+.table__title {
+}
+.table__sum {
+}
+.table__type {
+}
+.table__category {
+}
+.table__date {
+}
+.modal {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease 0s;
+  background-color: rgba(0, 0, 0, 0.235);
+}
+.modal__active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal__container {
+  background-color: white;
+  width: 600px;
+  border-radius: 15px;
+  padding: 15px;
+}
+.modal__top {
+}
+.modal__title {
+  font-size: 25px;
+  color: #8b4513;
+  font-family: "Kanit", sans-serif;
+  text-align: center;
+  padding-top: 25px;
+}
+
+.modal__columns {
+}
+.modal__amount {
+  border: 1px solid;
+  border-radius: 5px;
+  width: 100%;
+  padding: 11px 16px;
+  background: none;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #8b4513;
+}
+.modal__price,
+.modal__date,
+.modal__category,
+.modal__type,
+.modal__name {
+  color: #8b4513;
+  font-family: "Kanit", sans-serif;
+  font-size: 20px;
+  padding-bottom: 10px;
+  padding-top: 15px;
+}
+.input__date {
+  border: 1px solid;
+  border-radius: 5px;
+  width: 100%;
+  padding: 11px 16px;
+  background: none;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #8b4513;
+}
+
+.modal__input {
+  border: 1px solid;
+  border-radius: 5px;
+  width: 100%;
+  padding: 11px 16px;
+  background: none;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #8b4513;
+}
+.type__select {
+  border: 1px solid;
+  border-radius: 5px;
+  width: 100%;
+  padding: 11px 16px;
+  background: none;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #8b4513;
+}
+.category__select {
+  border: 1px solid;
+  border-radius: 5px;
+  width: 100%;
+  padding: 11px 16px;
+  background: none;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #8b4513;
+}
+.date {
+  border: 1px solid;
+  border-radius: 5px;
+  width: 100%;
+  padding: 11px 16px;
+  background: none;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #8b4513;
+}
+.modal__btns {
+  font-family: "Kanit", sans-serif;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+.modal__cancel {
+  background-color: #8b4513;
+  color: white;
+  font-family: "Kanit", sans-serif;
+  border-radius: 5px;
+  border-color: white;
+  box-shadow: none;
+  height: 40px;
+  width: 180px;
+}
+.modal__apply {
+  background-color: #8b4513;
+  color: white;
+  font-family: "Kanit", sans-serif;
+  border-radius: 5px;
+  border-color: white;
+  box-shadow: none;
+  height: 40px;
+  width: 180px;
+}
+.modal__container {
+  padding-bottom: 50px;
+}

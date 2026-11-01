@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./reset.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+    <title>Мои финансы</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="contener">
+        <div class="header__box">
+          <h1 class="header__titile">Мои финансы</h1>
+          <button class="header__btn">+ Добавить операцию</button>
+        </div>
+        <div class="header__status">
+          <div class="header__income">
+            Доходы: <span class="span__income">450000</span>
+          </div>
+          <div class="header__expense">
+            Расходы: <span class="span__expense">3000</span>
+          </div>
+          <div class="header__balance">
+            Баланс: <span class="span__balance">90000</span>
+          </div>
+          <div class="header__date">Дата: <span class="span__date"></span></div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="contener">
+        <h1 class="main__title">Таблица расходов и доходов</h1>
+        <div class="main__table">
+          <table>
+            <thead>
+              <th class="table__title">название</th>
+              <th class="table__sum">сумма</th>
+              <th class="table__type">тип</th>
+              <th class="table__category">категория</th>
+              <th class="table__date">дата</th>
+            </thead>
+            <tbody class="table__exemple">
+              <template class="table__template">
+                <tr class="table__item">
+                  <td class="item__title">Зарплата</td>
+                  <td class="item__amount">+120000</td>
+                  <td class="item__type">Доход</td>
+                  <td class="item__category">Работа</td>
+                  <td class="item__date">01.03.2025</td>
+                  <td><button class="delete__btn">x</button></td>
+                </tr>
+              </template>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+
+    <div class="modal">
+      <div class="modal__container">
+        <div class="modal__top">
+          <h1 class="modal__title">Новые расходы</h1>
+          <h3 class="modal__name">Название:</h3>
+        </div>
+        <form class="modal__form">
+          <div class="modal__columns">
+            <input
+              type="text"
+              class="modal__input"
+              placeholder="Какие у тебя были расходы?..."
+            />
+            <h3 class="modal__price">Сумма:</h3>
+            <input type="number" class="modal__amount" />
+            <h3 class="modal__type">Тип:</h3>
+            <select name="" id="" class="type__select">
+              <option value="expense">Расход</option>
+              <option value="income">Доход</option>
+            </select>
+            <h3 class="modal__category">Категория:</h3>
+            <select name="" id="" class="category__select"></select>
+            <h3 class="modal__date">Дата:</h3>
+            <input type="date" class="input__date" name="date" required />
+          </div>
+          <div class="modal__btns">
+            <button type="button" class="modal__cancel">Отмена</button>
+            <button type="submit" class="modal__apply">Добавить</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

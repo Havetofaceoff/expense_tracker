@@ -1,0 +1,82 @@
+/* РѕР±РЅСѓР»СЏРµРј РІСЃРµ РЅР°СЃС‚СЂРѕР№РєРё РїРѕ СѓРјРѕР»С‡Р°РЅРёСЋ */
+* {
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+/* РјРµРЅСЏРµС‚ РїРѕРґСЃС‡РµС‚ С€РёСЂРёРЅС‹ Р±Р»РѕРєР° РґР»СЏ СѓРґРѕР±СЃС‚РІР° */
+*,
+*:before,
+*:after {
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+/* СѓР±РёСЂР°РµРј Р»РёРЅРёРё РѕР±РІРѕРґРєРё Сѓ Р±СЂР°СѓР·РµСЂРѕРІ */
+:focus,
+:active {
+  outline: none;
+}
+a:focus,
+a:active {
+  outline: none;
+}
+/* РґРµР»Р°РµРј Р·РЅР°С‡РµРЅРёСЏ Р±Р»РѕС‡РЅС‹РјРё */
+nav,
+footer,
+header,
+aside {
+  display: block;
+}
+/* СѓСЂР°РІРЅРёРІР°РµРј РїРѕРІРµРґРµРЅРёРµ С€СЂРёС„С‚РѕРІ Рё СЌР»РµРјРµРЅС‚РѕРІ РґР»СЏ СЂР°Р·РЅС‹С… Р±СЂР°СѓР·РµСЂРѕРІ */
+html,
+body {
+  width: 100%;
+  font-size: 100%;
+  line-height: 1;
+  font-size: 14px;
+  -ms-text-size-adjust: 100%;
+  -mos-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
+}
+/* РїСЂРѕСЃРёРј С‚РµРіРё РЅР°СЃР»РµРґРѕРІР°С‚СЊ СЃРµРјРµР№СЃС‚РІРѕ С€СЂРёС„С‚Р° */
+input,
+button,
+textarea {
+  font-family: inherit;
+}
+/* СѓР±РёСЂР°РµРј РЅРµРєРѕС‚РѕСЂС‹Рµ РѕСЃРѕР±РµРЅРЅРѕСЃС‚Рё РІ СЂР°Р·РЅС‹С… Р±СЂР°СѓР·РµСЂР°С… */
+input::-ms-clear {
+  display: none;
+}
+button {
+  cursor: pointer;
+}
+button::-moz-focus-inner {
+  padding: 0;
+  border: 0;
+}
+a,
+a:visited {
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: none;
+}
+ul li {
+  list-style: none;
+}
+img {
+  vertical-align: top;
+}
+/* РѕР±РЅСѓР»СЏРµРј Р·Р°РіРѕР»РѕРІРєРё h */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: 400;
+}
